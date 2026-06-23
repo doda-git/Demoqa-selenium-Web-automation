@@ -53,26 +53,25 @@ This project follows a **Layered Page Object Model (POM)** architecture for bett
 - Supports multi-line input
 - Max length: 500 characters
 ## 📂 Project Structure
-```demoqa-selenium-automation  
-├── src  
-│ ├── main  
-│ │ ├── java  
-│ │ │ ├── com.demoqa.locators  
-│ │ │ ├── com.demoqa.pages  
-│ │ │ └── com.demoqa.utils  
-│ │ └── resources  
-│ └── test  
-│ ├── java  
-│ │ ├── com.demoqa.base  
-│ │ ├── com.demoqa.listeners
-│ │ └── com.demoqa.tests  
-│ └── resources  
-│ └── Test Case Report.xlsx 
-├── allure-report 
-├── target 
-├── test-output 
-├── pom.xml  
-└── testng.xml
+```demoqa-selenium-automation
+├── src
+│   ├── main
+│   │   ├── java
+│   │   │   ├── com.demoqa.locators
+│   │   │   ├── com.demoqa.pages
+│   │   │   └── com.demoqa.utils
+│   │   └── resources
+│   └── test
+│       ├── java
+│       │   ├── com.demoqa.base
+│       │   ├── com.demoqa.listeners
+│       │   └── com.demoqa.tests
+│       └── resources
+│           └── Test Case Report.xlsx
+├── allure-report
+│   └── index.html
+├── pom.xml
+├── testng.xml
 └── README.md
 ```
 ## 📊 Reporting
@@ -112,5 +111,5 @@ mvn clean test
 
 To generate and view the Allure report after execution:
 ```bash
-allure serve allure-report
+allure generate target/allure-results --clean -o allure-report
 ```
