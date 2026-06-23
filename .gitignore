@@ -1,4 +1,4 @@
-# Eclipse build/output
+# Build/output
 bin/
 target/
 
@@ -9,6 +9,11 @@ target/
 # Eclipse project files (optional — some teams keep these)
 .classpath
 .project
+
+# Test/tooling output
+.allure/
+test-output/
+ajcore.*.txt
 
 # OS/editor junk
 *.log
