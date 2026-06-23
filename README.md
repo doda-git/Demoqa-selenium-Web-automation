@@ -104,7 +104,7 @@ Before running the project, make sure you have:
 
 ## 🚀 How to Run
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/doda-git/Demoqa-selenium-Web-automation.git
 cd demoqa-selenium-automation
 mvn clean test
 ```
